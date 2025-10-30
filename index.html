@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>丸山様のポートフォリオ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>丸山 太郎</h1>
+                <p>Web Developer</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#profile">プロフィール</a></li>
+                <li><a href="#education">学歴</a></li>
+                <li><a href="#skills">スキル</a></li>
+                <li><a href="#qualifications">資格</a></li>
+                <li><a href="#activities">活動履歴</a></li>
+                <li><a href="#projects">制作物</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main>
+        <!-- プロフィールセクション -->
+        <section id="profile" class="profile-section">
+            <div class="container">
+                <div class="profile-content">
+                    <div class="profile-image">
+                        <img src="https://via.placeholder.com/300x300?text=Profile+Photo" alt="プロフィール写真">
+                    </div>
+                    <div class="profile-info">
+                        <h2>プロフィール</h2>
+                        <h3>丸山 太郎</h3>
+                        <p class="profile-description">
+                            プログラミングに情熱を持つ学生です。特にPythonとJavaを得意とし、
+                            Web開発からデータ分析まで幅広い分野に興味を持っています。
+                            チームワークを大切にし、常に新しい技術の習得に励んでいます。
+                        </p>
+                        <div class="profile-details">
+                            <div class="detail-item">
+                                <i class="fas fa-birthday-cake"></i>
+                                <span>生年月日: 2003年4月15日</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>出身地: 東京都</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>maruyama.taro@example.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 学歴セクション -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2 class="section-title">学歴</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>○○高等学校</h3>
+                            <p class="timeline-date">2019年4月 入学 - 2022年3月 卒業</p>
+                            <p>普通科卒業。在学中はコンピュータ部に所属し、プログラミングの基礎を学習。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>○○大学 情報学部</h3>
+                            <p class="timeline-date">2022年4月 入学 - 2026年3月 卒業予定</p>
+                            <p>情報工学を専攻。プログラミング、データベース、ネットワークについて学習中。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- スキルセクション -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">スキル</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>プログラミング言語</h3>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Python</span>
+                                <span>上級</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <p>データ分析、Web開発（Django/Flask）、機械学習の基礎</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Java</span>
+                                <span>中級</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                            <p>オブジェクト指向プログラミング、Spring Bootの基礎</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>中級</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                            <p>フロントエンド開発、Node.js、React.jsの基礎</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML/CSS</span>
+                                <span>上級</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                            <p>レスポンシブデザイン、SCSS、Bootstrap</p>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>技術・ツール</h3>
+                        <div class="tech-skills">
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">GitHub</span>
+                            <span class="tech-tag">VS Code</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">AWS (基礎)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 保有資格セクション -->
+        <section id="qualifications" class="qualifications-section">
+            <div class="container">
+                <h2 class="section-title">保有資格</h2>
+                <div class="qualifications-grid">
+                    <div class="qualification-item">
+                        <div class="qualification-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>実用英語技能検定</h3>
+                        <p class="qualification-level">準2級</p>
+                        <p class="qualification-date">2021年10月取得</p>
+                    </div>
+                    <div class="qualification-item">
+                        <div class="qualification-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>ITパスポート</h3>
+                        <p class="qualification-level">合格</p>
+                        <p class="qualification-date">2023年6月取得</p>
+                    </div>
+                    <div class="qualification-item">
+                        <div class="qualification-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>日商簿記検定</h3>
+                        <p class="qualification-level">3級</p>
+                        <p class="qualification-date">2023年2月取得</p>
+                    </div>
+                    <div class="qualification-item">
+                        <div class="qualification-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>普通自動車運転免許</h3>
+                        <p class="qualification-level">第一種</p>
+                        <p class="qualification-date">2022年8月取得</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 活動履歴セクション -->
+        <section id="activities" class="activities-section">
+            <div class="container">
+                <h2 class="section-title">活動履歴</h2>
+                <div class="activities-timeline">
+                    <div class="activity-item">
+                        <div class="activity-date">2024年9月 - 現在</div>
+                        <div class="activity-content">
+                            <h3>大学プログラミングサークル 部長</h3>
+                            <p>サークルの運営管理と新入生へのプログラミング指導を担当。月1回の勉強会を企画・運営。</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-date">2024年8月</div>
+                        <div class="activity-content">
+                            <h3>インターンシップ参加</h3>
+                            <p>○○株式会社にて2週間のWebアプリケーション開発インターンシップに参加。チーム開発の経験を積む。</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-date">2024年3月</div>
+                        <div class="activity-content">
+                            <h3>ハッカソン参加</h3>
+                            <p>地域課題解決をテーマとしたハッカソンに参加。チームでWebアプリケーションを開発し、優秀賞を受賞。</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-date">2023年4月 - 2024年3月</div>
+                        <div class="activity-content">
+                            <h3>アルバイト（個別指導塾講師）</h3>
+                            <p>中学生・高校生に数学と理科を指導。分かりやすく教える能力とコミュニケーション能力を向上。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 制作物セクション -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">制作物</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Todo+App" alt="Todo管理アプリ">
+                        </div>
+                        <div class="project-content">
+                            <h3>Todo管理アプリ</h3>
+                            <p>PythonのDjangoフレームワークを使用して開発したWebアプリケーション。ユーザー認証機能付き。</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>SQLite</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">デモ</a>
+                                <a href="#" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Weather+App" alt="天気予報アプリ">
+                        </div>
+                        <div class="project-content">
+                            <h3>天気予報アプリ</h3>
+                            <p>JavaScriptとAPIを使用した天気予報表示アプリ。位置情報を取得して現在地の天気を表示。</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>HTML/CSS</span>
+                                <span>Weather API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">デモ</a>
+                                <a href="#" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Data+Analysis" alt="データ分析プロジェクト">
+                        </div>
+                        <div class="project-content">
+                            <h3>売上データ分析</h3>
+                            <p>Pythonのpandasとmatplotlibを使用して小売店の売上データを分析し、可視化したプロジェクト。</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                                <span>Jupyter</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">レポート</a>
+                                <a href="#" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Java+Game" alt="Javaゲーム">
+                        </div>
+                        <div class="project-content">
+                            <h3>ブロック崩しゲーム</h3>
+                            <p>JavaのSwingライブラリを使用して作成したブロック崩しゲーム。オブジェクト指向の設計を重視。</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>Swing</span>
+                                <span>OOP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">プレイ</a>
+                                <a href="#" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- お問い合わせセクション -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">お問い合わせ</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>連絡先</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>maruyama.taro@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/maruyama-taro</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span>linkedin.com/in/maruyama-taro</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>090-1234-5678</span>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>メッセージをお送りください</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="name">お名前</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">メールアドレス</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">件名</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">メッセージ</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">送信</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 丸山太郎. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
